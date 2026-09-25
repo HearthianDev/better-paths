@@ -4,8 +4,7 @@
   "package": "net.HearthianDev.betterpaths.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "block.DirtPathBlockMixin",
-    "item.ShovelItemMixin"
+    "block.PathBlockMixin"
   ],
   "client": [
   ],
