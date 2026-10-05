@@ -15,9 +15,9 @@ import static net.HearthianDev.betterpaths.util.BlockStateUtil.BlockAllowedAbove
 @Mixin(PathBlock.class)
 public class PathBlockMixin {
     @Inject(method = "canSurvive", at = @At(value = "HEAD"), cancellable = true)
-    public void canPlaceAtMixin(BlockState state, LevelReader world, BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
-        BlockState blockState = world.getBlockState(pos.above());
+    public void canPlaceAtMixin(BlockState state, LevelReader level, BlockPos pos, CallbackInfoReturnable<Boolean> cir) {
+        BlockState aboveState = level.getBlockState(pos.above());
 
-        cir.setReturnValue(BlockAllowedAboveDirtPathBlock(blockState));
+        cir.setReturnValue(BlockAllowedAboveDirtPathBlock(aboveState));
     }
 }

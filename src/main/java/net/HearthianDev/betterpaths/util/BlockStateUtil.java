@@ -19,17 +19,20 @@ public class BlockStateUtil {
                 || blockState.isAir()
                 || blockState.is(BlockTags.FENCE_GATES)
                 || blockState.is(BlockTags.TRAPDOORS)
+                || blockState.is(BlockTags.WOODEN_SHELVES)
                 || blockState.is(BlockTags.WALL_SIGNS)
-                || blockState.is(BlockTags.CAVE_VINES)
                 || blockState.is(BlockTags.ALL_HANGING_SIGNS)
+
                 || block instanceof BellBlock
                 || block instanceof IronBarsBlock
                 || block instanceof ConduitBlock
                 || block instanceof WebBlock
                 || block instanceof BaseCoralFanBlock
                 || block instanceof WallBannerBlock
+                || block instanceof LadderBlock
                 || (block instanceof LanternBlock && blockState.getValue(LanternBlock.HANGING).equals(true))
                 || (block instanceof PointedDripstoneBlock && blockState.getValue(PointedDripstoneBlock.TIP_DIRECTION).equals(Direction.DOWN))
+                || (block instanceof SulfurSpikeBlock && blockState.getValue(SulfurSpikeBlock.TIP_DIRECTION).equals(Direction.DOWN))
                 || (block instanceof ChainBlock && !blockState.getValue(ChainBlock.AXIS).equals(Direction.Axis.Y))
                 || (block instanceof AmethystClusterBlock && !blockState.getValue(AmethystClusterBlock.FACING).equals(Direction.UP))
                 || (block instanceof GrindstoneBlock && !blockState.getValue(FaceAttachedHorizontalDirectionalBlock.FACE).equals(AttachFace.FLOOR))
